@@ -5,4 +5,5 @@ export const event={recipient:'Luuuu,',paragraphs:[
  'Así que prepárate, que tenemos un día muy especial para ti!',
  'Aquí van los detalles 💌'],
  details:[['📅','19 de diciembre'],['⏰','9:00 a. m.'],['📍','Club Universitario de Regatas – La Punta'],['👙 Dress code:','ropa de baño blanca']],
+ treasureClue:'Y ahora el tesoro lo tienes que encontrar tú. Este año Papá Noel se adelantó con la Navidad: tu primer regalo del mes está bajo el árbol.',
  farewell:'Con muchísimo cariño,',signature:'Tu Team Bride 💕'};
