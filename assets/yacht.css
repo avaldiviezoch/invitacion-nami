@@ -1,0 +1,10 @@
+/* V02 additions only. Approved scene.css is intentionally untouched. */
+#yacht-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;contain:strict}
+#yacht-controls{margin-top:25px;padding-top:22px;border-top:1px solid #c5dfe9}
+#yacht-controls h2{font-size:18px;font-weight:500;letter-spacing:-.025em;margin:8px 0 6px}
+#yacht-controls .section-label{font-size:9px;letter-spacing:.16em;color:#527d91}
+#yacht-controls .section-note{font-size:11px;line-height:1.5;color:#527d91;margin:0 0 20px}
+#yacht-controls .yacht-actions{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 12px}
+#yacht-controls button{background:#fff;border:1px solid #c2dce7;border-radius:8px;color:#285b75;padding:11px 12px;font-size:11px;min-height:40px}
+#yacht-controls button:first-child{background:#164e6b;color:#fff;border-color:#164e6b}
+#yacht-status{display:block;font-size:10px;line-height:1.5;color:#527d91}

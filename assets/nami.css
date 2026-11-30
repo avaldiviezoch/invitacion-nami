@@ -1,0 +1,7 @@
+/* V03 additions only: approved ocean and yacht stylesheet remain unchanged. */
+#nami-controls{border-top:1px solid #c5dfe9;padding-top:22px;margin-top:22px}
+#nami-controls .section-label{font-size:9px;letter-spacing:.16em;color:#527d91}
+#nami-controls h2{font-size:18px;font-weight:500;letter-spacing:-.025em;margin:8px 0 6px}
+#nami-controls p{font-size:11px;line-height:1.5;color:#527d91;margin:0 0 18px}
+#nami-controls button{background:#164e6b;border:1px solid #164e6b;border-radius:8px;color:#fff;padding:11px 12px;font-size:11px;min-height:40px;margin:4px 5px 8px 0}
+#nami-controls output.status{display:block;font-size:10px;color:#527d91;line-height:1.5}

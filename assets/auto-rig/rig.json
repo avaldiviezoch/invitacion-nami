@@ -1,0 +1,608 @@
+{
+  "canvas": {
+    "w": 768,
+    "h": 1316
+  },
+  "anchors": {
+    "face": {
+      "cx": 311.12062191664796,
+      "cy": 153.84672230300643,
+      "x0": 223,
+      "x1": 393,
+      "y0": 58,
+      "y1": 264
+    },
+    "eyeL": {
+      "x0": 254,
+      "x1": 283,
+      "y0": 170,
+      "y1": 197,
+      "icx": 271.6320469358171,
+      "icy": 183.785501489573,
+      "closeY": 186.74
+    },
+    "eyeR": {
+      "x0": 313,
+      "x1": 351,
+      "y0": 145,
+      "y1": 174,
+      "icx": 334.20810236391236,
+      "icy": 159.6585643027543,
+      "closeY": 162.98
+    },
+    "mouth": {
+      "x0": 288,
+      "x1": 353,
+      "y0": 192,
+      "y1": 250,
+      "cx": 323.34681273510586,
+      "cy": 219.83612068815154
+    },
+    "neckPivot": {
+      "cx": 356.7917027013398,
+      "cy": 298.15
+    },
+    "neckTop": 180,
+    "neckBottom": 319,
+    "bodyPivot": {
+      "cx": 356.7917027013398,
+      "cy": 768
+    },
+    "faceScale": 0.5105105105105106,
+    "hairRootY": 118
+  },
+  "warnings": [
+    "\u4e0d\u8db3\u3059\u308b\u9589\u3058\u76ee\u3092\u81ea\u52d5\u914d\u7f6e\u3057\u307e\u3057\u305f\uff08\u300c\u76ee\u300d\u306e\u5dee\u5206\u30d0\u30fc\u3067\u8abf\u6574\u53ef\uff09",
+    "mouth_close \u304c\u7121\u3044\u305f\u3081\u6c4e\u7528\u9589\u3058\u53e3\u3092\u81ea\u52d5\u914d\u7f6e\u3057\u307e\u3057\u305f\uff08\u300c\u53e3\u300d\u306e\u30d0\u30fc\u3067\u8abf\u6574\u53ef\uff09"
+  ],
+  "layers": [
+    {
+      "name": "veil",
+      "source": "derived topwear veil",
+      "x": 152,
+      "y": 1,
+      "w": 562,
+      "h": 649,
+      "z": -1,
+      "depth": 0.52,
+      "group": "head",
+      "phys": "hair",
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "veil.png"
+    },
+    {
+      "name": "topwear",
+      "source": "topwear",
+      "x": 152,
+      "y": 1,
+      "w": 562,
+      "h": 649,
+      "z": 0,
+      "depth": 0.9,
+      "group": "body",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "bodice.png"
+    },
+    {
+      "name": "back hair",
+      "source": "back hair",
+      "x": 213,
+      "y": 32,
+      "w": 456,
+      "h": 504,
+      "z": 1,
+      "depth": 0.55,
+      "group": "head",
+      "phys": "hair",
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": [
+        {
+          "x": 245,
+          "tipY": 315,
+          "rootY": 69
+        },
+        {
+          "x": 305,
+          "tipY": 450,
+          "rootY": 36
+        },
+        {
+          "x": 375,
+          "tipY": 499,
+          "rootY": 44
+        },
+        {
+          "x": 501,
+          "tipY": 528,
+          "rootY": 225
+        },
+        {
+          "x": 566,
+          "tipY": 493,
+          "rootY": 237
+        },
+        {
+          "x": 636,
+          "tipY": 461,
+          "rootY": 326
+        }
+      ],
+      "file": "part-1.png"
+    },
+    {
+      "name": "bottomwear",
+      "source": "bottomwear",
+      "x": 65,
+      "y": 526,
+      "w": 600,
+      "h": 790,
+      "z": 2,
+      "depth": 0.88,
+      "group": "body",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "gown-full.png"
+    },
+    {
+      "name": "neck",
+      "source": "neck",
+      "x": 308,
+      "y": 178,
+      "w": 104,
+      "h": 144,
+      "z": 3,
+      "depth": 0.95,
+      "group": "body",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-3.png"
+    },
+    {
+      "name": "handwear_2",
+      "source": "handwear_2",
+      "x": 55,
+      "y": 304,
+      "w": 242,
+      "h": 464,
+      "z": 4,
+      "depth": 0.86,
+      "group": "body",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-4.png",
+      "arm": {
+        "shoulder": [
+          257.5,
+          341
+        ],
+        "elbow": [
+          175.0,
+          531
+        ],
+        "wrist": [
+          103.0,
+          703
+        ]
+      }
+    },
+    {
+      "name": "earwear",
+      "source": "earwear",
+      "x": 270,
+      "y": 190,
+      "w": 132,
+      "h": 63,
+      "z": 5,
+      "depth": 0.97,
+      "group": "head",
+      "phys": "sway",
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": [
+        {
+          "x": 278,
+          "tipY": 250,
+          "rootY": 228
+        }
+      ],
+      "file": "part-5.png"
+    },
+    {
+      "name": "face",
+      "source": "face",
+      "x": 221,
+      "y": 56,
+      "w": 175,
+      "h": 211,
+      "z": 6,
+      "depth": 1,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-6.png"
+    },
+    {
+      "name": "ears_2",
+      "source": "ears_2",
+      "x": 253,
+      "y": 188,
+      "w": 38,
+      "h": 53,
+      "z": 7,
+      "depth": 0.96,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-7.png"
+    },
+    {
+      "name": "eyebrow_1_r",
+      "source": "eyebrow_1",
+      "x": 292,
+      "y": 124,
+      "w": 47,
+      "h": 28,
+      "z": 8,
+      "depth": 1.14,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": "R",
+      "strands": null,
+      "file": "part-8.png"
+    },
+    {
+      "name": "mouth_open",
+      "source": "mouth",
+      "x": 286,
+      "y": 190,
+      "w": 70,
+      "h": 63,
+      "z": 9,
+      "depth": 1.08,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "mouthOpen",
+      "side": null,
+      "strands": null,
+      "file": "part-9.png"
+    },
+    {
+      "name": "mouth_close",
+      "source": "",
+      "x": 287,
+      "y": 200,
+      "w": 72,
+      "h": 18,
+      "z": 10,
+      "depth": 1.08,
+      "group": "head",
+      "phys": null,
+      "fade": "mouthClose",
+      "side": null,
+      "strands": null,
+      "synthetic": true,
+      "file": "part-10.png"
+    },
+    {
+      "name": "ears_1",
+      "source": "ears_1",
+      "x": 379,
+      "y": 142,
+      "w": 28,
+      "h": 62,
+      "z": 11,
+      "depth": 0.96,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-11.png"
+    },
+    {
+      "name": "irides_2_l",
+      "source": "irides_2",
+      "x": 260,
+      "y": 170,
+      "w": 25,
+      "h": 28,
+      "z": 12,
+      "depth": 1.08,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "eyeOpen",
+      "side": "L",
+      "strands": null,
+      "file": "part-12.png"
+    },
+    {
+      "name": "eyewhite_2_l",
+      "source": "eyewhite_2",
+      "x": 252,
+      "y": 168,
+      "w": 34,
+      "h": 32,
+      "z": 13,
+      "depth": 1.06,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "eyeOpen",
+      "side": "L",
+      "strands": null,
+      "file": "part-13.png"
+    },
+    {
+      "name": "eyewhite_1_r",
+      "source": "eyewhite_1",
+      "x": 311,
+      "y": 143,
+      "w": 43,
+      "h": 34,
+      "z": 14,
+      "depth": 1.06,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "eyeOpen",
+      "side": "R",
+      "strands": null,
+      "file": "part-14.png"
+    },
+    {
+      "name": "eyebrow_2_l",
+      "source": "eyebrow_2",
+      "x": 236,
+      "y": 155,
+      "w": 36,
+      "h": 14,
+      "z": 15,
+      "depth": 1.14,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": "L",
+      "strands": null,
+      "file": "part-15.png"
+    },
+    {
+      "name": "irides_1_r",
+      "source": "irides_1",
+      "x": 321,
+      "y": 145,
+      "w": 28,
+      "h": 30,
+      "z": 16,
+      "depth": 1.08,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "eyeOpen",
+      "side": "R",
+      "strands": null,
+      "file": "part-16.png"
+    },
+    {
+      "name": "eyelash_2_l",
+      "source": "eyelash_2",
+      "x": 244,
+      "y": 163,
+      "w": 40,
+      "h": 32,
+      "z": 17,
+      "depth": 1.12,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "eyeOpen",
+      "side": "L",
+      "strands": null,
+      "file": "part-17.png"
+    },
+    {
+      "name": "eyelash_1_r",
+      "source": "eyelash_1",
+      "x": 305,
+      "y": 137,
+      "w": 53,
+      "h": 30,
+      "z": 18,
+      "depth": 1.12,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": "eyeOpen",
+      "side": "R",
+      "strands": null,
+      "file": "part-18.png"
+    },
+    {
+      "name": "eye_close_l",
+      "source": "",
+      "x": 253,
+      "y": 178,
+      "w": 32,
+      "h": 15,
+      "z": 19,
+      "depth": 1.12,
+      "group": "head",
+      "phys": null,
+      "fade": "eyeClose",
+      "side": "L",
+      "strands": null,
+      "synthetic": true,
+      "file": "part-19.png"
+    },
+    {
+      "name": "eye_close_r",
+      "source": "",
+      "x": 311,
+      "y": 155,
+      "w": 42,
+      "h": 14,
+      "z": 20,
+      "depth": 1.12,
+      "group": "head",
+      "phys": null,
+      "fade": "eyeClose",
+      "side": "R",
+      "strands": null,
+      "synthetic": true,
+      "file": "part-20.png"
+    },
+    {
+      "name": "nose",
+      "source": "nose",
+      "x": 277,
+      "y": 158,
+      "w": 37,
+      "h": 52,
+      "z": 21,
+      "depth": 1.15,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-21.png"
+    },
+    {
+      "name": "front hair",
+      "source": "front hair",
+      "x": 189,
+      "y": 49,
+      "w": 235,
+      "h": 331,
+      "z": 22,
+      "depth": 1.28,
+      "group": "head",
+      "phys": "hair",
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": [
+        {
+          "x": 239,
+          "tipY": 209,
+          "rootY": 67
+        },
+        {
+          "x": 277,
+          "tipY": 136,
+          "rootY": 52
+        },
+        {
+          "x": 316,
+          "tipY": 138,
+          "rootY": 56
+        },
+        {
+          "x": 355,
+          "tipY": 145,
+          "rootY": 75
+        },
+        {
+          "x": 396,
+          "tipY": 375,
+          "rootY": 128
+        }
+      ],
+      "file": "part-22.png"
+    },
+    {
+      "name": "handwear_1",
+      "source": "handwear_1",
+      "x": 313,
+      "y": 261,
+      "w": 180,
+      "h": 507,
+      "z": 23,
+      "depth": 0.86,
+      "group": "body",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-23.png",
+      "arm": {
+        "shoulder": [
+          452.5,
+          301
+        ],
+        "elbow": [
+          437.0,
+          509
+        ],
+        "wrist": [
+          374.5,
+          697
+        ]
+      }
+    },
+    {
+      "name": "headwear",
+      "source": "headwear",
+      "x": 183,
+      "y": 16,
+      "w": 262,
+      "h": 258,
+      "z": 24,
+      "depth": 1.2,
+      "group": "head",
+      "phys": null,
+      "opacity": 1,
+      "fade": null,
+      "side": null,
+      "strands": null,
+      "file": "part-24.png"
+    }
+  ],
+  "pipeline": {
+    "source": "See-through official free demo",
+    "resolution": 768,
+    "seed": 42,
+    "psdLayers": 22,
+    "autoRigParts": 26,
+    "manualDrawing": false,
+    "calibration": [
+      "layer-name suffix compatibility",
+      "PSD masks applied",
+      "veil mask subdivision",
+      "arm pivots estimated from alpha silhouette",
+      "Source satin folds extended into full-length gown; procedural silhouette, not new AI anatomy"
+    ]
+  }
+}

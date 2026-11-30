@@ -1,0 +1,10 @@
+// All contact targets derive from the same hinged plane used by the lid renderer.
+export function chestGeometry(sequence){const w=350,cx=315,front=680,hinge=610,D=135,angle=Math.max(0,Math.min(1,sequence.opening))*1.75;
+ const y=hinge+D*.52*Math.cos(angle)-D*1.05*Math.sin(angle),spread=w*(1+.018*Math.sin(angle));
+ const lid=[{x:cx-w*.43,y:hinge},{x:cx+w*.43,y:hinge},{x:cx+spread*.5,y},{x:cx-spread*.5,y}];
+ const point=u=>({x:cx-w*.5+w*u,y:front+4});
+ return {cx,w,front,hinge,angle,lid,body:[{x:cx-w/2,y:front},{x:cx+w/2,y:front},{x:cx+w/2,y:front+170},{x:cx-w/2,y:front+170}],left:{x:cx-w*.39,y:front-1},right:{x:cx+w*.505,y:front+47},floor:[{x:cx-w*.43,y:hinge},{x:cx+w*.43,y:hinge},{x:cx+w*.5,y:front+6},{x:cx-w*.5,y:front+6}]};
+}
+export function texturedQuad(ctx,image,points,alpha=1,rows=2,cols=4){ctx.save();ctx.globalAlpha*=alpha;const point=(u,v)=>({x:(1-v)*((1-u)*points[0].x+u*points[1].x)+v*((1-u)*points[3].x+u*points[2].x),y:(1-v)*((1-u)*points[0].y+u*points[1].y)+v*((1-u)*points[3].y+u*points[2].y)});
+ function tri(a,b,c,ta,tb,tc){const den=(tb.x-ta.x)*(tc.y-ta.y)-(tc.x-ta.x)*(tb.y-ta.y);if(Math.abs(den)<.0001)return;const A=((b.x-a.x)*(tc.y-ta.y)-(c.x-a.x)*(tb.y-ta.y))/den,B=((b.y-a.y)*(tc.y-ta.y)-(c.y-a.y)*(tb.y-ta.y))/den,C=((c.x-a.x)*(tb.x-ta.x)-(b.x-a.x)*(tc.x-ta.x))/den,D=((c.y-a.y)*(tb.x-ta.x)-(b.y-a.y)*(tc.x-ta.x))/den;ctx.save();ctx.beginPath();const center={x:(a.x+b.x+c.x)/3,y:(a.y+b.y+c.y)/3},expand=p=>({x:p.x+(p.x-center.x)*.007,y:p.y+(p.y-center.y)*.007}),aa=expand(a),bb=expand(b),cc=expand(c);ctx.moveTo(aa.x,aa.y);ctx.lineTo(bb.x,bb.y);ctx.lineTo(cc.x,cc.y);ctx.closePath();ctx.clip();ctx.transform(A,B,C,D,a.x-A*ta.x-C*ta.y,a.y-B*ta.x-D*ta.y);ctx.drawImage(image,0,0);ctx.restore()}
+ for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const u=i/cols,v=j/rows,U=(i+1)/cols,V=(j+1)/rows,a=point(u,v),b=point(U,v),c=point(U,V),d=point(u,V),ta={x:u*image.width,y:v*image.height},tb={x:U*image.width,y:v*image.height},tc={x:U*image.width,y:V*image.height},td={x:u*image.width,y:V*image.height};tri(a,b,c,ta,tb,tc);tri(a,c,d,ta,tc,td)}ctx.restore()}

@@ -1,0 +1,8 @@
+assets/** -text
+vendor/** -text
+*.png -text
+*.webp -text
+*.md text eol=lf
+*.mjs text eol=lf
+.github/** text eol=lf
+index.html -text
