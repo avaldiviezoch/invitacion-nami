@@ -25,3 +25,6 @@ Chrome pasó flujo, seis expresiones, scroll, relectura, recursos y consola, ~59
 Repositorio creado privado y vacío: https://github.com/avaldiviezoch/invitacion-nami (id 1477297826). No se ha hecho push; Actions aún no se ha ejecutado en GitHub y Pages no se ha habilitado. La autorización pendiente cubre tanto la visibilidad pública de los datos del evento como los derechos para publicar personajes, bandera y demás material gráfico derivado de One Piece. No inferir esa autorización de las pruebas técnicas.
 
 Remote origin configurado con URL HTTPS sin credenciales. La publicación pública, primer push de contenidos y habilitación de Pages quedan pendientes de confirmación explícita. No usar GitHub URL predicha como evidencia de sitio activo.
+
+## Autorización recibida
+El usuario autorizó expresamente hacer público avaldiviezoch/invitacion-nami y publicar en GitHub Pages. Se añaden noindex/nofollow; reducen indexación, no hacen privado el contenido. Inicio de despliegue autorizado; resultado online se registrará después de comprobarlo.
