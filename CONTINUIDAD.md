@@ -22,4 +22,6 @@ Cuenta autenticada avaldiviezoch; credencial local con ámbitos repo y workflow 
 
 Chrome pasó flujo, seis expresiones, scroll, relectura, recursos y consola, ~59,9 FPS observados. WebKit pasó las mismas comprobaciones, ~21 FPS en el entorno Windows de prueba. WebKit no es una prueba en Safari/iPhone físico. La validación desde GitHub Pages sigue pendiente porque el sitio todavía no está publicado.
 
-El repositorio remoto no se ha creado; Actions aún no se ha ejecutado en GitHub. La autorización pendiente cubre tanto la visibilidad pública de los datos del evento como los derechos para publicar personajes, bandera y demás material gráfico derivado de One Piece. No inferir esa autorización de las pruebas técnicas.
+Repositorio creado privado y vacío: https://github.com/avaldiviezoch/invitacion-nami (id 1477297826). No se ha hecho push; Actions aún no se ha ejecutado en GitHub y Pages no se ha habilitado. La autorización pendiente cubre tanto la visibilidad pública de los datos del evento como los derechos para publicar personajes, bandera y demás material gráfico derivado de One Piece. No inferir esa autorización de las pruebas técnicas.
+
+Remote origin configurado con URL HTTPS sin credenciales. La publicación pública, primer push de contenidos y habilitación de Pages quedan pendientes de confirmación explícita. No usar GitHub URL predicha como evidencia de sitio activo.
