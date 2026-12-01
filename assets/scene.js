@@ -15,7 +15,10 @@ const metrics={status:'loading',fps:0,draws:0,cpuMs:0,width:0,height:0};
 function sync(){for(const [key]of definitions){controls.querySelector(`[data-key="${key}"]`).value=settings[key];document.querySelector(`#value-${key}`).value=key==='direction'?`${settings[key]}°`:key==='horizon'?`${settings[key]}%`:settings[key].toFixed(2)}scene.style.setProperty('--horizon',`${settings.horizon}%`);dirty=true}
 controls.addEventListener('input',e=>{if(e.target.dataset.key){settings[e.target.dataset.key]=Number(e.target.value);sync();schedule()}});
 const toggle=document.querySelector('#settings-toggle'),panel=document.querySelector('#settings');
-function open(value){panel.hidden=!value;toggle.setAttribute('aria-expanded',String(value));if(value)panel.querySelector('button').focus();else toggle.focus()}
+// Production hides editing controls; opt in with ?editor=1.
+const editorEnabled=new URLSearchParams(location.search).get('editor')==='1';
+if(editorEnabled)document.documentElement.dataset.editor='1';
+function open(value){if(value&&!editorEnabled)return;panel.hidden=!value;toggle.setAttribute('aria-expanded',String(value));if(value)panel.querySelector('button').focus();else toggle.focus()}
 toggle.onclick=()=>open(panel.hidden);document.querySelector('#close').onclick=()=>open(false);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)open(false);if(e.key.toLowerCase()==='h'&&e.target.tagName!=='INPUT')open(panel.hidden)});
 document.querySelector('#reset').onclick=()=>{Object.assign(settings,defaults);sync();schedule()};
 document.querySelector('#pause').onclick=()=>{paused=!paused;scene.classList.toggle('paused',paused);document.querySelector('#pause').textContent=paused?'Reanudar':'Pausar';schedule()};
